@@ -2,7 +2,7 @@
 
 ### Release instructions! 
 * Bump up version number in package.json
-* run `grunt build`
+* run `grunt html2js && grunt build`
 * commit your changes by `git commit -am 'chore(release): [version number]'`
 * `git checkout release`
 * `git merge master` or whatever your source branch was.  
